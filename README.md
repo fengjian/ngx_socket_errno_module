@@ -1,3 +1,5 @@
+
+
 #  Cloudflare's extension for HTTP status codes
 
 Introducing a GitHub project aimed at modifying the NGINX source code to implement Cloudflare's extension for HTTP status codes at the socket level. This project focuses on enhancing NGINX's capabilities to handle socket-level errors and respond with appropriate HTTP status codes, as specified by Cloudflare's extension. By integrating Cloudflare's functionality into NGINX, this project enhances web server reliability and provides more accurate error responses to clients, improving overall user experience. Developers and system administrators seeking to enhance NGINX's error handling capabilities will find this project valuable for implementing Cloudflare's socket-level error handling features. Explore the modified NGINX source code and leverage Cloudflare's extension to enhance your web server's error handling capabilities.
@@ -43,7 +45,7 @@ make install
 load_module modules/ngx_http_socket_errno_module.so;
 
 http {
-	socket_errno on;
+	socket_errno on; # default is off
 ...
 
 * Rebuilt URL to: 127.0.0.1/
@@ -67,5 +69,3 @@ http {
 <html><head><title>522 Connection Time Out</title></head><body bgcolor="white"><center><h1>522 Connection Time Out</h1></center><hr><center>socket errno</center></body></html>522#
 
 ```
-
-
